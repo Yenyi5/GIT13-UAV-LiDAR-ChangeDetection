@@ -218,3 +218,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# LiDAR datasets
+data/
+*.laz
+*.las
+
+# Python
+__pycache__/
+.venv/
+
+# macOS
+.DS_Store
