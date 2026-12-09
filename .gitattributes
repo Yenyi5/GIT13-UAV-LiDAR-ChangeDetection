@@ -1,1 +1,1 @@
-Data/配准后的数据/*.laz filter=lfs diff=lfs merge=lfs -text
+"Data/Registrierte Punktwolken/*.laz" filter=lfs diff=lfs merge=lfs -text
